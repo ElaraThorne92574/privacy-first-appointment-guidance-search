@@ -1,0 +1,19 @@
+# privacy-first-appointment-guidance-search
+
+> Typed Python semantic search for appointment guidance with privacy-aware operational notifications.
+
+## What this repository proves
+
+User outcome: Searches operational care guidance while keeping outbound notifications free of appointment detail.
+Use case: appointment guidance search
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query
+Runnable entry points: see README.md
+Verification sources: `tests/test_appointment_search.py`, `tests/test_loader.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
